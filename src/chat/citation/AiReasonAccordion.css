@@ -1,0 +1,64 @@
+/* Accordion outer container */
+.ai-accordion-container {
+    border-bottom: 1.5px solid #e5e7eb;
+    /* border-radius: 8px;
+    margin-bottom: 10px; */
+    background: #fff;
+  }
+  
+  /* Header */
+  .ai-accordion-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    cursor: pointer;
+  }
+  
+  .ai-accordion-left {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+  }
+  
+  .ai-accordion-text {
+    display: flex;
+    flex-direction: column;
+    max-width: 90%;
+  }
+  
+  .ai-acc-title {
+    color: #101828;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  .ai-acc-subtitle {
+    color: #101828;
+    font-size: 14px;
+    margin: 2px 0 0 0;
+    font-weight: 400;
+  }
+  
+  /* Chevron button wrapper */
+  .ai-accordion-toggle {
+    border: 1px solid #EAECF0;
+    border-radius: 50%;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Accordion content */
+  .ai-accordion-content {
+    padding: 12px 18px;
+    padding-top: 0;
+    font-size: 13px;
+    color: #475467;
+    line-height: 1.5;
+    cursor: text;
+  }
+  

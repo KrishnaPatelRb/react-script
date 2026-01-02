@@ -1,0 +1,272 @@
+:root {
+  --font-tungsten-techo-cw-web-assistant: "__TungstenFont_872f8f", "__TungstenFont_Fallback_872f8f";     /* Inheriting from AAA website */
+  --font-bryant-techo-cw-web-assistant: "__BryantFont_77faa7", "__BryantFont_Fallback_77faa7"           /* Inheriting from AAA website */
+}
+
+.techo-cw-web-assistant-content-chat-wrapper {
+  display: flex;
+  flex-direction: row;
+  height: calc(100vh - 110px);
+  /* width: 100%; */
+  /* min-width: 450px; */
+  overflow: hidden;
+  flex-shrink: 0;
+  position: fixed;
+  top: 110px;
+  left: 0;
+  z-index: 9;
+}
+
+.techo-cw-web-assistant-chat-widget-closed {
+  display: flex;
+  flex-direction: row;
+  height: calc(100vh - 110px);
+  width: 0px !important;
+  min-width: 0px !important;
+  overflow: hidden;
+}
+
+.techo-cw-web-assistant-chat-container-in-layout {
+  position: unset !important;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.techo-cw-web-assistant-app-root {
+  overflow: auto;
+  width: 100%;
+}
+
+.techo-cw-web-assistant-resizer {
+  /* cursor: col-resize; */
+  z-index: 10;
+  width: 2px;
+  margin-left: -2px;
+}
+
+
+
+/* body {
+  display: flex;
+  flex-direction: row-reverse;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+} */
+
+main:has(> div#content.techo-cw-web-assistant-root-content) {
+  display: flex;
+  flex-direction: row-reverse;
+  /* height: calc(100vh - 65px); */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+}
+
+footer:has(> div#footer.techo-cw-web-assistant-root-footer) {
+  display: flex;
+  flex-direction: row-reverse;
+  /* height: calc(100vh - 65px); */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+}
+
+main > div#content:first-of-type {
+  width: 100%;
+  /* overflow: auto; */
+}
+
+/* body {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+#__next {
+  width: 100%;
+}
+
+#__next:has(> div > main > div:not(#content)) {
+  width: calc(100% - 450px);
+} */
+
+/* nextjs */
+/* body:has(> div[hidden] + div) > div[hidden] + div {
+  width: 100%;
+  overflow: auto;
+} */
+
+/* next js */
+/* body > div#__next:first-of-type {
+  width: 100%;
+  overflow: auto;
+} */
+
+/* react vite */
+/* body > div#root:first-of-type {
+  width: 100%;
+  overflow: auto;
+} */
+
+/* body > div:not(#react-chat-widget, .techo-cw-web-assistant-content-chat-wrapper) {
+  width: 100%;
+  overflow: auto;
+} */
+
+
+
+
+/* for second layout */
+/* body:has(> .techo-cw-web-assistant-content-chat-wrapper:not(.techo-cw-web-assistant-chat-widget-closed)) {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+body:has(> .techo-cw-web-assistant-content-chat-wrapper:not(.techo-cw-web-assistant-chat-widget-closed))
+  > .techo-cw-web-assistant-content-chat-wrapper {
+  height: calc(100vh - 64px);
+  top: 64px;
+}
+
+body:has(> .techo-cw-web-assistant-content-chat-wrapper:not(.techo-cw-web-assistant-chat-widget-closed))
+  > #__next {
+  width: 50%;
+} */
+
+/* Apply to <body> if __next contains that class */
+body:has(> #__next.techo-cw-web-assistant-half-width) {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+body:has(> #__next.techo-cw-web-assistant-half-width)
+  > .techo-cw-web-assistant-content-chat-wrapper {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    /* width: 100%; */
+    /* min-width: 450px; */
+    overflow: hidden;
+    flex-shrink: 0;
+    position: fixed;
+    top: 0px;
+    left: 0;
+    z-index: 10;
+}
+
+
+/* #__next:has(.techo-cw-web-assistant-half-width) {
+  width: 50%;
+} */
+
+.techo-cw-web-assistant-half-width {
+  width: calc(100vw - 30vw);
+}
+
+.techo-floating-chat-icon {
+  animation: fadeIn 0.4s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* styles for prime react components */
+.techo-cw-web-assistant-floating-chat-icon {
+  opacity: 1;
+  background-color: white !important;
+  border: 1px solid #d1d5db;
+  width: 60px;
+  height: 60px;
+  color: white;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+  font-size: 1.5rem;
+  padding: 8px;
+  border-radius: 50%;
+  overflow: visible;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  vertical-align: middle;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+
+  outline: 0px;
+  margin: 0px;
+  user-select: none;
+  appearance: none;
+  text-decoration: none;
+
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(25, 118, 210, 0.7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 15px rgba(25, 118, 210, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(25, 118, 210, 0);
+  }
+}
+
+@keyframes blink {
+
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  51%,
+  100% {
+    opacity: 0.3;
+  }
+}
+
+/* .techo-cw-web-assistant-floating-chat-icon:hover {
+  background-color: rgb(0, 48, 135);
+  filter: brightness(0.9);
+  transform: scale(1.1);
+} */
+
+.techo-chat-icon-badge.p-badge {
+  background-color: #FF4444;
+  animation: blink 2s infinite;
+  position: absolute;
+  top: -3px;
+  right: -4px;
+  height: 8px;
+  width: 8px;
+  min-width: unset;
+}
+.techo-chat-container {
+      background-color: rgb(255, 255, 255);
+    color: rgba(0, 0, 0, 0.87);
+}
+
+@media screen and (max-width: 950px) {
+  #techo-cw-web-assistant-floating-chat-icon {
+    display: none;
+  }
+}
+
+
+
+

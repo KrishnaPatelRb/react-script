@@ -1,0 +1,231 @@
+.aaa-web-assistant-card-container {
+  border-radius: 8px;
+  border: 1px solid #d0d1d1;
+  background: #f2f3f3;
+  display: block !important;
+  max-width: 400px;
+  .heading {
+    padding: 16px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px 8px 0 0;
+
+    /* background: linear-gradient(
+        105deg,
+        #fdfdfd 0%,
+        #ccc 25%,
+        #d5d5d5 40%,
+        #c0c0c0 75%,
+        #e5e5e5 100%
+      ),
+      linear-gradient(
+        105deg,
+        #ba0c2f 0%,
+        #990a2e 25%,
+        #ba0c2f 40%,
+        #c11237 73%,
+        #ba0c2f 100%
+      ); */
+  }
+
+  .heading .name-and-price {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .heading .title {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .heading .price-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+  }
+
+  .heading .price {
+    font-size: 16px;
+    font-weight: 500;
+    color: #222;
+  }
+
+  .heading .old-price-wrap {
+    position: relative;
+  }
+
+  .heading .old-price {
+    font-size: 12px;
+    color: rgba(34, 34, 34, 0.5);
+  }
+
+  .heading .strike {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    border-top: 1px solid rgba(34, 34, 34, 0.5);
+  }
+
+  .heading .logo {
+    width: 40px;
+    height: auto;
+  }
+  .content-container {
+    padding: 16px 12px 12px;
+  }
+
+  .card-title {
+    color: #003087;
+    text-align: right;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .card-accordion {
+    border-radius: 8px;
+    background: #fff;
+    margin-top: 8px;
+    border: 1px solid rgba(34, 34, 34, 0.2);
+  }
+  .card-accordion .header {
+    cursor: pointer;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .card-accordion .list-container {
+    padding: 12px;
+    color: #17212b;
+    font-size: 14px;
+    font-weight: 500;
+    .view-more-cta {
+      /* padding: 10px 18px; */
+      /* border-radius: 8px; */
+      /* border: 1px solid #222; */
+      /* color: #222; */
+      font-size: 14px;
+      font-weight: 500;
+      width: fit-content;
+      color: #003087;
+    }
+  }
+  .summary-container {
+    padding: 12px;
+    color: #17212b;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .card-action-cta {
+    border-radius: 8px;
+    background: #003087;
+    padding: 12px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    cursor: pointer;
+    .link-text,
+    .link-icon {
+      color: #fff;
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+
+  .addon-container {
+    display: flex;
+    flex-direction: column !important;
+    gap: 8px;
+    padding: 12px;
+  }
+  .addon-item {
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    color: #fff;
+    min-height: 52px;
+  }
+  .addon-item .header {
+    cursor: pointer;
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .addon-item.eagle {
+    background: linear-gradient(
+      105deg,
+      #2a6b73 0%,
+      #004851 24.48%,
+      #2a6b73 39.27%,
+      #1e5e66 71.9%,
+      #2a6b73 97.91%
+    );
+  }
+  .addon-item.buckeyes {
+    background: linear-gradient(
+      105deg,
+      #ba0c2f 0%,
+      #990a2e 24.48%,
+      #ba0c2f 39.27%,
+      #c11237 71.9%,
+      #ba0c2f 97.91%
+    );
+  }
+  .addon-item.commander {
+    background: linear-gradient(
+      105deg,
+      #5a1414 0%,
+      #430e0e 24.48%,
+      #5a1414 39.27%,
+      #521212 71.9%,
+      #5a1414 97.91%
+    );
+  }
+  .addon-logo {
+    margin-bottom: 0 !important;
+  }
+  .addon-item .free {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-left: 4px;
+  }
+
+  .addon-item .addon-content {
+    border-radius: 8px;
+    background: #fff;
+    padding: 12px;
+    margin-bottom: 12px;
+    .addon-content-header {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .addon-content-header .add-cta {
+      border-radius: 8px;
+      padding: 7px 18px;
+      background: #003087;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      cursor: pointer;
+    }
+    .addon-text {
+      color: #000;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.07px;
+      display: flex;
+      gap: 8px;
+      flex-direction: column;
+      margin-top: 8px;
+    }
+    .addon-text li {
+      padding: 0 !important;
+    }
+  }
+}

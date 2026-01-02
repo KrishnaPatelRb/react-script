@@ -1,0 +1,107 @@
+.ai-reasoning-container {
+    border: 1.5px solid #D0D1D1;
+    border-radius: 12px;
+    width: 100%;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  
+  /* Header */
+  .ai-reasoning-header {
+    /* background: #F2F4F8; */
+    width: 100%;
+    padding: 12px;
+    /* border-top: 1px solid #E9ECFD; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    cursor: text;
+  }
+  
+  .ai-reasoning-header-left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    color: #101828;
+    font-weight: 500;
+    font-size: 13px;
+  }
+  
+  /* Body layout */
+  .ai-reasoning-body {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+  }
+  
+  .ai-left-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    transition: width 0.3s ease;
+  }
+  
+  .ai-left-section.shrink {
+    width: 30%;
+  }
+  
+  /* Icon circle */
+  .ai-reasoning-icon-wrapper {
+    background: #F2F4F8;
+    border-radius: 50%;
+    padding: 10px;
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Accordion Basics (if your accordion uses your own classes) */
+  .ai-accordion {
+    border-top: 1px solid #EFEFEF;
+    padding: 14px 16px;
+  }
+  
+  .ai-accordion-title {
+    font-weight: 600;
+    font-size: 15px;
+  }
+  
+  .ai-accordion-subtitle {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 8px;
+  }
+  
+  .ai-accordion-content {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  /* Markdown styling */
+  .ai-markdown-wrapper p {
+    margin-bottom: 8px;
+  }
+  
+  .ai-markdown-wrapper ul,
+  .ai-markdown-wrapper ol {
+    padding-left: 20px;
+  }
+  
+  .ai-markdown-wrapper code {
+    background: #f3f3f3;
+    padding: 3px 5px;
+    border-radius: 4px;
+    font-family: monospace;
+  }
+  
+  .ai-markdown-wrapper pre {
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 6px;
+    overflow-x: auto;
+  }
+  

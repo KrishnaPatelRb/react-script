@@ -1,0 +1,71 @@
+details.accordion > summary.accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+details.accordion > summary.accordion-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0rem;
+  font-weight: 700;
+  color: #DA291C;
+  font-size: 1.125rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+details.accordion > details.accordion > summary.accordion-summary  {
+  font-size: 16px;
+}
+
+details.accordion > details.accordion > details.accordion > summary.accordion-summary  {
+  font-size: 16px;
+}
+
+details.accordion > summary.accordion-summary .pi {
+  margin-left: 0.5rem;
+  font-size: 1.25rem;
+  opacity: 0.75;
+}
+details.accordion[open] > summary.accordion-summary .pi {
+  opacity: 1;
+}
+
+a span span code {
+  color: #fff;
+}
+
+code {
+  /* color: #d63384; */
+  /* background-color: rgba(214, 51, 132, 0.1); */
+  /* padding: 0.1rem 0.2rem; */
+  /* border-radius: 0.2rem; */
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-bryant-techo-cw-web-assistant);
+}
+
+pre code {
+  /* display: block; */
+  /* padding: 1rem; */
+  overflow-x: auto;
+  /* background-color: #ffffff; */
+  border-radius: 0.3rem;
+}
+
+/* details > summary { padding-left: 1rem; }
+  details details > summary { padding-left: 2rem; }
+  details details details > summary { padding-left: 3rem; } */
+
+details > details > details > summary > span {
+  font-size: 16px;
+}
+.agentLabelGradient {
+  background-image: linear-gradient(90deg, #2563eb, #9333ea);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-weight: 500;
+  text-transform: capitalize;
+}
